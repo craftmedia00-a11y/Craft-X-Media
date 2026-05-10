@@ -1,0 +1,9 @@
+[submodule "skills"]
+	path = skills
+	url = https://github.com/anthropics/skills.git
+[submodule "social-media-skills"]
+	path = social-media-skills
+	url = https://github.com/charlie947/social-media-skills.git
+[submodule "Deep-Research-skills"]
+	path = Deep-Research-skills
+	url = https://github.com/Weizhena/Deep-Research-skills.git

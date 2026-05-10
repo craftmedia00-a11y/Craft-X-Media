@@ -1,0 +1,24 @@
+{
+  "name": "craftxmedia-v2",
+  "version": "2.0.0",
+  "description": "CraftX Media AI Ajan Sistemi",
+  "private": true,
+  "scripts": {
+    "prepare": "husky",
+    "lint": "bash Hooks/lint.sh",
+    "lint:md": "markdownlint '**/*.md' --ignore node_modules --ignore '.husky'",
+    "health": "bash Hooks/project-health-check.sh",
+    "pre-push": "bash Hooks/pre-push-check.sh"
+  },
+  "lint-staged": {
+    "*.md": [
+      "markdownlint --ignore node_modules",
+      "bash Hooks/lint-staged-check.sh"
+    ]
+  },
+  "devDependencies": {
+    "husky": "^9.1.0",
+    "lint-staged": "^15.2.0",
+    "markdownlint-cli": "^0.43.0"
+  }
+}

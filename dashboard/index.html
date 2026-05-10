@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Craft X Media AI Agent System — Virtual Office HQ">
+  <title>Craft X Media — Headquarters</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Particles Background -->
+  <div class="particles-bg" id="particles"></div>
+  <div class="grid-bg"></div>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="logo">
+      <div class="logo-icon">X</div>
+      <div>
+        <div class="logo-text"><span>Craft X</span> Media</div>
+        <div class="logo-sub">headquarters</div>
+      </div>
+    </div>
+    <div class="nav-pills" id="navPills"></div>
+    <div class="top-right">
+      <button class="shimmer-btn" id="standupBtn">
+        📋 Standup Board
+        <span class="badge" id="alertBadge"></span>
+      </button>
+      <div class="clock" id="clock"></div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main">
+    <!-- Stats Row -->
+    <div class="stats-row" id="statsRow"></div>
+
+    <!-- Content Grid -->
+    <div class="content-grid">
+      <!-- Canvas / Office View -->
+      <div class="canvas-section">
+        <div class="canvas-header">
+          <div>
+            <div class="canvas-title"><span class="dot"></span> Sanal Ofis — Canlı</div>
+            <div class="canvas-subtitle">Ajanlara tıklayarak detay görüntüle</div>
+          </div>
+          <div style="font-size:10px;color:var(--text-muted);font-family:'JetBrains Mono',monospace;">
+            9 AJAN AKTİF
+          </div>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="officeCanvas"></canvas>
+        </div>
+      </div>
+
+      <!-- Right Sidebar -->
+      <div class="right-sidebar">
+        <!-- Agent Cards -->
+        <div id="agentCards"></div>
+        <!-- Activity Feed -->
+        <div class="activity-section">
+          <div class="activity-header">⚡ Son Aktiviteler</div>
+          <div class="activity-list" id="activityList"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottom-section">
+      <!-- Partner List -->
+      <div class="partner-section">
+        <div class="section-header">
+          <div class="section-title">👥 Partner Portföyü</div>
+          <div style="font-size:11px;color:var(--text-muted)">16 aktif partner</div>
+        </div>
+        <div class="partner-list" id="partnerList"></div>
+      </div>
+
+      <!-- Alerts -->
+      <div class="alert-section">
+        <div class="section-header">
+          <div class="section-title">🚨 Dikkat Gerektiren Durumlar</div>
+        </div>
+        <div id="alertList"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Detail Panel -->
+  <aside class="detail-panel" id="detailPanel">
+    <button class="detail-close" id="detailClose">✕</button>
+    <div id="detailContent"></div>
+  </aside>
+
+  <!-- Standup Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <div class="modal-title">📋 Standup Board — Günlük Durum</div>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Tooltip -->
+  <div class="tooltip" id="tooltip"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/isometric.js"></script>
+  <script src="js/office.js"></script>
+  <script src="js/agents.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
